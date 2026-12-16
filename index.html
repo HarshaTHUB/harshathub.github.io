@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'" />
+    <title>Harsha T — Software Developer</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="main.js" defer></script>
+    <script src="illustrations.js" defer></script>
+  </head>
+  <body id="home">
+    <!-- Navigation links jump to matching section IDs. -->
+    <header>
+      <a class="logo" href="#home">HT<i>.</i></a>
+      <nav>
+        <a href="#home">Home</a><a href="#work">Projects</a><a href="#about">About</a
+        ><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <!-- Home: introduction and processor illustration -->
+      <div class="hero">
+        <div>
+          <small>Portfolio / 2026</small>
+          <h1>Harsha T<i>.</i></h1>
+          <div class="role">Software Developer · Applied AI</div>
+          <p class="intro">
+            I build full-stack web apps and machine learning tools, from offline speech
+            translation to crop recommendations.
+          </p>
+          <div class="actions">
+            <a class="btn dark" href="#work">View projects ↓</a
+            ><a class="btn" href="#contact">Get in touch ↗</a>
+          </div>
+        </div>
+        <figure>
+          <canvas
+            width="1200"
+            height="920"
+            id="spiral"
+            aria-label="Isometric processor with a spiral etched into its circuitry"
+          ></canvas>
+          <figcaption class="cap">
+            <span>Fig. 01 &nbsp; / &nbsp; Processor architecture</span><span>HT–01</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Projects: each article contains one project. -->
+      <section id="work">
+        <div class="row">
+          <h2>Selected projects<i>.</i></h2>
+          <small>2024 – 2026</small>
+        </div>
+        <div class="grid">
+          <article>
+            <div class="art"><canvas width="1000" height="500" id="voice"></canvas></div>
+            <time>2026 · Android</time>
+            <h3>TransOff</h3>
+            <p>
+              Translate spoken conversations between nearby Android devices, even without an
+              internet connection.
+            </p>
+            <div class="tags">Whisper · NLLB · ONNX · Bluetooth LE</div>
+            <details>
+              <summary>How it works</summary>
+              <p>
+                Whisper transcribes speech and NLLB translates it on the device. I used ONNX
+                Runtime, INT8 quantization and a key-value cache to reduce latency. Bluetooth
+                Low Energy connects the two devices directly, keeping the conversation local.
+              </p>
+            </details>
+          </article>
+          <article>
+            <div class="art">
+              <canvas
+                width="1000"
+                height="500"
+                id="field"
+                aria-label="Golden wheat overlooking rows of crops at sunrise"
+              ></canvas>
+            </div>
+            <time>2024 · Web application</time>
+            <h3>Crop Recommendation System</h3>
+            <p>
+              Find crops suited to a field’s soil and local climate, then revisit past
+              recommendations.
+            </p>
+            <div class="tags">Python · Django · SQLite · Pandas</div>
+            <details>
+              <summary>How it works</summary>
+              <p>
+                I analyzed agricultural data with NumPy, Pandas and Matplotlib and used random
+                forest and support vector machine models to recommend crops. The Django app
+                stores each user’s recommendation history in SQLite.
+              </p>
+            </details>
+          </article>
+        </div>
+      </section>
+
+      <!-- Education, experience and skills -->
+      <section id="about" class="split">
+        <h2>About me<i>.</i></h2>
+        <div>
+          <div class="block">
+            <time>February – May 2026</time>
+            <h3>MERN Stack Intern at VTricks Technologies</h3>
+            <p>
+              I connected responsive React interfaces to REST APIs, worked with databases and
+              took part in team code reviews.
+            </p>
+          </div>
+          <div class="block">
+            <time>Expected graduation · 2026</time>
+            <h3>BE in Computer Science Engineering</h3>
+            <p>Sambhram Institute of Technology</p>
+          </div>
+          <div class="block">
+            <h3>How I use AI</h3>
+            <p>
+              For TransOff, I combined two language models so a phone can transcribe and
+              translate speech offline. For crop selection, I used classification models to
+              match soil and climate data to suitable crops.
+            </p>
+            <p>
+              I’m also exploring how to build applications with large language models in Python
+              and trace their responses with LangSmith.
+            </p>
+          </div>
+          <div class="block">
+            <h3>Technical skills</h3>
+            <p>
+              Java, JavaScript, C, SQL, Python basics, HTML and CSS<br />React, Node.js,
+              Express, MySQL, Git, AWS and Linux
+            </p>
+          </div>
+          <div class="block">
+            <h3>Hackathon finals</h3>
+            <p>
+              My team reached the top 30 out of more than 400 teams at the IBM SkillsBuild
+              Hackathon and the top 40 at the Cyber Crime Conclave Hackathon.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Course certificates -->
+      <section id="certificates">
+        <div class="row">
+          <h2>Certificates<i>.</i></h2>
+          <small>LangChain Academy &amp; NPTEL</small>
+        </div>
+        <div class="block">
+          <time>LangChain Academy · 24 October 2026</time>
+          <h3>Quickstart: LangSmith Essentials</h3>
+          <p>
+            Tracing and debugging AI applications. A trace shows the inputs, outputs and timing
+            of each step, helping identify where a response went wrong.
+          </p>
+        </div>
+        <div class="block">
+          <time>LangChain Academy · 14 October 2026</time>
+          <h3>Quickstart: LangChain Essentials - Python</h3>
+          <p>
+            Building Python applications that connect language models to tools. An agent can
+            choose a tool, use its result and return an answer to the user.
+          </p>
+        </div>
+        <div class="block">
+          <time>NPTEL · Elite</time>
+          <h3>Data Structures and Algorithms Using Java</h3>
+          <p>
+            I implemented core data structures in Java and practiced choosing algorithms based
+            on their time and memory costs. For example, a hash table supports fast lookups,
+            while a queue keeps tasks in arrival order.
+          </p>
+        </div>
+      </section>
+
+      <!-- Example contact details. LinkedIn and GitHub are live. -->
+      <section class="split" id="contact">
+        <div>
+          <h2>Contact Me<i>.</i></h2>
+          <p class="direct">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M1 11L23 1l-7 22-5-9 8-9-10 8Z" />
+            </svg>
+            harsha@example.com
+          </p>
+          <p class="direct">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 2h5l2 6-3 2q2 5 7 7l2-3 6 2v5Q4 23 2 4Z" />
+            </svg>
+            +91 00000 00000
+          </p>
+          <div class="social">
+            <a href="https://www.linkedin.com/in/harsha-t-9270aa279">LinkedIn ↗</a>
+            <a href="https://github.com/HarshaTHUB">GitHub ↗</a>
+          </div>
+          <a class="btn" href="Harsha-T.pdf" download>Download CV ↓</a>
+        </div>
+        <form id="contact-form" aria-label="Contact form demo" autocomplete="off">
+          <input required placeholder="Your Name" aria-label="Your Name" />
+          <input required type="email" placeholder="Your Email" aria-label="Your Email" />
+          <textarea required rows="7" placeholder="Your Message" aria-label="Your Message"></textarea>
+          <button class="btn" type="submit">Submit ↗</button>
+          <p role="status">Demo form and sample contact details. Reach me on LinkedIn.</p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer><strong>Harsha T.</strong><a href="#home">Back to top ↑</a></footer>
+  </body>
+</html>
